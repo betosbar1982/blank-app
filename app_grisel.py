@@ -89,5 +89,5 @@ if password == "20011985":
     
     # Canción nativa local para Grisel
     st.write("")
-    st.subheader("🎵 Nuestra canción especial:")
+    st.subheader("🎵 espero te guste esta canción:")
     st.audio("musica.mp3")
