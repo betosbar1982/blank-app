@@ -81,10 +81,7 @@ if password == "13122010":
     
     # Canción especial de Billie Eilish integrada perfectamente
     st.subheader("🎵 Una canción para ti, Abril:")
-        # Botón estético para abrir la canción en YouTube
-    st.subheader("🎵 Una canción para ti, Abril:")
     st.audio("musica.mp3")
 
 
     st.error("❌ Código incorrecto. ¡Pregúntale a tus papás si no te acuerdas de qué día naciste! 😉")
-ya me 
