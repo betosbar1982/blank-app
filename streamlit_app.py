@@ -87,3 +87,4 @@ if password == "13122010":
 
 
     st.error("❌ Código incorrecto. ¡Pregúntale a tus papás si no te acuerdas de qué día naciste! 😉")
+ya me 
