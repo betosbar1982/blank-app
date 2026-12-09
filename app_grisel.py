@@ -61,7 +61,7 @@ st.write("---")
 
 # 2. EL MENSAJE SECRETO ENCRIPTADO
 st.subheader("🔐 Tu Carta de Amor Sorpresa")
-st.write("Introduce tu clave secreta (Tu fecha de cumpleaños en formato DDMMAAAA) para abrir mi corazón:")
+# st.write("Introduce tu clave secreta (Tu fecha de cumpleaños en formato DDMMAAAA) para abrir mi corazón:")
 
 # Clave de desbloqueo: 20011985 (o pon la de su año si prefieres, ej: 20011990)
 password = st.text_input("Introduce el código secreto:", type="password")
