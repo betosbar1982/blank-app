@@ -35,7 +35,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Título Principal
-st.markdown('<p class="big-title">🌹 Para el Amor de mi Vida 🌹</p>', unsafe_allow_html=True)
+st.markdown('<p class="big-title">🌹 Para la niña mas linda 🌹</p>', unsafe_allow_html=True)
 st.markdown('<p class="subtitle">Un detalle único para una mujer extraordinaria</p>', unsafe_allow_html=True)
 
 # 1. CONTADOR REGRESIVO EMOCIONANTE
@@ -44,7 +44,7 @@ fecha_cumple = datetime.datetime(2027, 1, 20, 0, 0)
 ahora = datetime.datetime.now()
 
 if ahora < fecha_cumple:
-    st.subheader("⏳ Cuenta regresiva para tus Dulces 20 de Enero...")
+    st.subheader("⏳ Cuenta regresiva para el mejor día...")
     diferencia = fecha_cumple - ahora
     
     col1, col2, col3 = st.columns(3)
@@ -63,7 +63,7 @@ st.write("---")
 st.subheader("🔐 Tu Carta de Amor Sorpresa")
 st.write("Introduce tu clave secreta (Tu fecha de cumpleaños en formato DDMMAAAA) para abrir mi corazón:")
 
-# Clave de desbloqueo: 20012027 (o pon la de su año si prefieres, ej: 20011990)
+# Clave de desbloqueo: 20011985 (o pon la de su año si prefieres, ej: 20011990)
 password = st.text_input("Introduce el código secreto:", type="password")
 
 if password == "20011985":
@@ -72,17 +72,17 @@ if password == "20011985":
     
     st.markdown("""
     <div class="card-love">
-        <h3 style="color: #C2185B;">❤️ ¡TE AMO, GRISEL! ❤️</h3>
+        <h3 style="color: #C2185B;">❤️ ¡TE ADORO, GRISEL! ❤️</h3>
         <p style="font-size: 18px; color: #424242; line-height: 1.6;">
-            <b>Mi Grisel hermosa</b>, hoy en tu cumpleaños quiero recordarte que eres el amor de mi vida 
-            y la persona que ilumina cada uno de mis días. Compartir mi tiempo contigo es el regalo 
-            más maravilloso que el universo me ha dado.<br><br>
+            <b>Mi Grisel hermosa</b>, A veces es difícil poner en palabras todo o que provocas en mí, 
+            pero quería intentar decirte lo mucho que significas. Me encantas muchísimo,
+            Grisel. No es solo lolinda que eres por fuera, sino la forma en que iluminas todo
+            a tu alrededor cuando sonríes o cuando hablas de las cosas que te gustan.<br><br>
             Este espacio lo programé pensando en ti, cuidando cada detalle, porque te mereces un mundo 
-            lleno de magia, sorpresas y un amor infinito. Gracias por ser mi compañera, mi confidente 
-            y mi felicidad entera.<br><br>
-            ¡Que este nuevo año de vida te traiga puras bendiciones y sonrisas! Yo estaré aquí para 
-            amarte y cuidarte siempre.<br><br>
-            <b>Feliz Cumpleaños, mi reina. 👑🌹</b>
+            lleno de magia, sorpresas y un amor infinito. Gracias por haber llegado a mi vida, eres lo mejor
+            que me ha pasado.<br><br>
+            ¡Que este nuevo año de vida te traiga puras bendiciones y sonrisas!.<br><br>
+            <b>Feliz Cumpleaños, mi vida. 👑🌹</b>
         </p>
     </div>
     """, unsafe_allow_html=True)
