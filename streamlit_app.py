@@ -79,9 +79,9 @@ if password == "13122010":
     </div>
     """, unsafe_allow_html=True)
     
-    # Canción especial de Billie Eilish integrada perfectamente
+# Canción de Billie Eilish en formato MP3 nativo
     st.subheader("🎵 Una canción para ti, Abril:")
     st.audio("musica.mp3")
 
-
+elif password != "":
     st.error("❌ Código incorrecto. ¡Pregúntale a tus papás si no te acuerdas de qué día naciste! 😉")
