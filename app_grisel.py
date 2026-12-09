@@ -91,3 +91,5 @@ if password == "20011985":
     st.write("")
     st.subheader("🎵 espero te guste esta canción:")
     st.audio("musica.mp3")
+elif password != "":
+    st.error("❌ Código incorrecto. 😉")
