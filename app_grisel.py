@@ -66,7 +66,7 @@ st.subheader("🔐 Tu Carta de Amor Sorpresa")
 # Clave de desbloqueo: 20011985 (o pon la de su año si prefieres, ej: 20011990)
 password = st.text_input("Introduce el código secreto:", type="password")
 
-if password == "20011985":
+if password == "100107":
     # Efecto espectacular de celebración romántica (Estrellitas/Nieve que simulan magia)
     st.snow() 
     
