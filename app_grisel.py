@@ -74,9 +74,9 @@ if password == "20011985":
     <div class="card-love">
         <h3 style="color: #C2185B;">❤️ ¡TE ADORO, GRISEL! ❤️</h3>
         <p style="font-size: 18px; color: #424242; line-height: 1.6;">
-            <b>Mi Grisel hermosa</b>, A veces es difícil poner en palabras todo o que provocas en mí, 
+            <b>Mi Grisel hermosa</b>, A veces es difícil poner en palabras todo lo que provocas en mí, 
             pero quería intentar decirte lo mucho que significas. Me encantas muchísimo,
-            Grisel. No es solo lolinda que eres por fuera, sino la forma en que iluminas todo
+            Grisel. No es solo lo linda que eres por fuera, sino la forma en que iluminas todo
             a tu alrededor cuando sonríes o cuando hablas de las cosas que te gustan.<br><br>
             Este espacio lo programé pensando en ti, cuidando cada detalle, porque te mereces un mundo 
             lleno de magia, sorpresas y un amor infinito. Gracias por haber llegado a mi vida, eres lo mejor
