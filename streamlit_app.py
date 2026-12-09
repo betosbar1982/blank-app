@@ -81,15 +81,15 @@ if password == "13122010":
     
     # Canción especial de Billie Eilish integrada perfectamente
     st.subheader("🎵 Una canción para ti, Abril:")
-     # Botón estético para abrir la canción en Spotify
+        # Botón estético para abrir la canción en YouTube
     st.markdown("""
     <div style="text-align: center; margin-top: 20px;">
-        <a href="https://spotify.com" target="_blank" style="text-decoration: none;">
-            <button style="background-color: #1DB954; color: white; border: none; padding: 12px 24px; font-size: 16px; font-weight: bold; border-radius: 25px; cursor: pointer; box-shadow: 0px 4px 6px rgba(0,0,0,0.1);">
-                🟢 Escuchar "Birds of a Feather" en Spotify 🎵
+        <a href="https://youtube.com" target="_blank" style="text-decoration: none;">
+            <button style="background-color: #FF0000; color: white; border: none; padding: 12px 24px; font-size: 16px; font-weight: bold; border-radius: 25px; cursor: pointer; box-shadow: 0px 4px 6px rgba(0,0,0,0.1);">
+                🔴 Ver Video de "Birds of a Feather" en YouTube 🎵
             </button>
         </a>
     </div>
     """, unsafe_allow_html=True)
-elif password != "":
+
     st.error("❌ Código incorrecto. ¡Pregúntale a tus papás si no te acuerdas de qué día naciste! 😉")
