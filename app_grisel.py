@@ -66,7 +66,7 @@ st.write("Introduce tu clave secreta (Tu fecha de cumpleaños en formato DDMMAAA
 # Clave de desbloqueo: 20012027 (o pon la de su año si prefieres, ej: 20011990)
 password = st.text_input("Introduce el código secreto:", type="password")
 
-if password == "20012027":
+if password == "20011985":
     # Efecto espectacular de celebración romántica (Estrellitas/Nieve que simulan magia)
     st.snow() 
     
@@ -90,4 +90,4 @@ if password == "20012027":
     # Canción nativa local para Grisel
     st.write("")
     st.subheader("🎵 Nuestra canción especial:")
-    st.audio("cancion_grisel.mp3")
+    st.audio("musica.mp3")
