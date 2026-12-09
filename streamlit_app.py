@@ -3,7 +3,7 @@ import datetime
 import time
 
 # Configuración de la página (estilo móvil/espectacular)
-st.set_page_config(page_title="Feliz Cumpleaños Hija!", page_icon="✨", layout="centered")
+st.set_page_config(page_title="Feliz Cumpleaños Mi amor!", page_icon="✨", layout="centered")
 
 # Estilos CSS personalizados para que se vea súper bonito y moderno
 st.markdown("""
@@ -69,7 +69,7 @@ if password == "13122010":
     <div class="card">
         <h3>🎉 ¡CÓDIGO CORRECTO, ABRIL! 🎉</h3>
         <p style="font-size: 18px; color: #333;">
-            <b>Abril hermosa</b>, hoy cumples 16 años y no puedo creer lo rápido que pasa el tiempo. 
+            <b>Mi niña hermosa</b>, hoy cumples 16 años y no puedo creer lo rápido que pasa el tiempo. 
             Verte crecer, convertirte en una mujer inteligente, talentosa y de gran corazón 
             es el regalo más grande de mi vida.<br><br>
             Este pequeño espacio web lo programé pensando en ti, porque te mereces un mundo 
