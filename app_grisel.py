@@ -68,8 +68,8 @@ password = st.text_input("Introduce el código secreto:", type="password")
 
 if password == "20011985":
    # También dejamos los globos y la nieve nativos para máxima fiesta de Año Nuevo
-       st.balloons()
-       st.snow()
+    st.balloons()
+    st.snow()
     
     st.markdown("""
     <div class="card-love">
@@ -89,7 +89,6 @@ if password == "20011985":
     """, unsafe_allow_html=True)
     
     # Canción nativa local para Grisel
-    st.write("")
     st.subheader("🎵 espero te guste esta canción:")
     st.audio("musica2.mp3", autoplay=True)
 elif password != "":
