@@ -67,6 +67,7 @@ password = st.text_input("Introduce el código secreto:", type="password")
 
 if password == "01011960":
     # Efecto mágico de destellos en pantalla
+    st.balloons()
     st.snow() 
     
     st.markdown("""
