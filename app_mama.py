@@ -65,14 +65,46 @@ st.write("Introduce tu clave secreta (Tu fecha de cumpleaños en formato DDMMAAA
 # Clave de desbloqueo (Ejemplo: 01011960. Cambia el año por el real de tu mamá)
 password = st.text_input("Introduce el código secreto:", type="password")
 
-if password == "01011960":
-    # Efecto mágico de destellos en pantalla
+if password == "01011960": # Recuerda cambiar 1960 por el año real de tu mamá
+    # Efecto espectacular de Lluvia de Confeti Profesional 🎉
+    st.markdown("""
+        <script src="https://jsdelivr.net"></script>
+        <script>
+            // Lanza una ráfaga inicial de confeti
+            confetti({
+                particleCount: 150,
+                spread: 80,
+                origin: { y: 0.6 }
+            });
+            // Lanza ráfagas continuas durante 3 segundos
+            var duration = 3 * 1000;
+            var end = Date.now() + duration;
+            (function frame() {
+                confetti({
+                    particleCount: 5,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 }
+                });
+                confetti({
+                    particleCount: 5,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 }
+                });
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        </script>
+    """, unsafe_allow_html=True)
+    
+    # También dejamos los globos nativos para máxima fiesta
     st.balloons()
-    st.snow() 
     
     st.markdown("""
     <div class="card-mama">
-        <h3 style="color: #D4AF37;">💝 ¡TE AMO, MAMI! 💝</h3>
+        <h3 style="color: #D4AF37;">💝 ¡TE AMO, MAMÁ CARMEN! 💝</h3>
         <p style="font-size: 18px; color: #4E342E; line-height: 1.6;">
             <b>Mamita linda</b>, hoy que comienza un nuevo año y que celebras una vuelta más al sol, 
             quiero darte las gracias por ser mi guía, mi apoyo incondicional y el pilar de mi vida.<br><br>
@@ -80,7 +112,7 @@ if password == "01011960":
             testimonio de lo mucho que te admiro y te amo. Te mereces toda la felicidad del mundo, 
             hoy y cada día de este año que comienza.<br><br>
             ¡Que Dios te llene de salud, bendiciones y muchas alegrías!<br><br>
-            <b>¡Feliz Cumpleaños, Mami! 🥂🎂</b>
+            <b>¡Feliz Cumpleaños, Mamá! 🥂🎂</b>
         </p>
     </div>
     """, unsafe_allow_html=True)
@@ -89,5 +121,6 @@ if password == "01011960":
     st.write("")
     st.subheader("🎵 Una melodía especial para ti:")
     st.audio("cancion_mama.mp3", autoplay=True)
+
 elif password != "":
     st.error("❌ Código incorrecto. 😉")
