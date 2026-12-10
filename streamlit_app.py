@@ -81,7 +81,7 @@ if password == "13122010":
     
 # Canción de Billie Eilish en formato MP3 nativo
     st.subheader("🎵 Una canción para ti mi niña, espero te guste:")
-    st.audio("musica.mp3")
+    st.audio("musica.mp3", autoplay=True)
 
 elif password != "":
     st.error("❌ Código incorrecto. ¡Pregúntale a tus papás si no te acuerdas de qué día naciste! 😉")
