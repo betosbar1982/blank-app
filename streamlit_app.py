@@ -64,7 +64,6 @@ if password == "13122010":
      # Efecto espectacular de Lluvia de Confeti Profesional 🎉
     st.markdown("""
         <script src="https://jsdelivr.net"></script>
-        <script>
             // Lanza una ráfaga inicial de confeti
             confetti({
                 particleCount: 150,
