@@ -90,6 +90,6 @@ if password == "100107":
     # Canción nativa local para Grisel
     st.write("")
     st.subheader("🎵 espero te guste esta canción:")
-    st.audio("musica.mp3")
+    st.audio("musica.mp3", autoplay=True)
 elif password != "":
     st.error("❌ Código incorrecto. 😉")
