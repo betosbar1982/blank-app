@@ -51,9 +51,9 @@ if ahora < fecha_cumple:
     with col1:
         st.metric(label="Días restantes", value=f"{diferencia.days}")
     with col2:
-        st.metric(label="Horas para celebrar", value=f"{int(diferencia.seconds // 3600)}")
+        st.metric(label="Horas restantes", value=f"{int(diferencia.seconds // 3600)}")
     with col3:
-        st.metric(label="Minutos de espera", value=f"{int((diferencia.seconds % 3600) // 60)}")
+        st.metric(label="Minutos restantes", value=f"{int((diferencia.seconds % 3600) // 60)}")
 else:
     st.subheader("🎉 ¡LLEGÓ EL DÍA MÁS ESPERADO DEL AÑO! 🎉")
 
