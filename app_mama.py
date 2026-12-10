@@ -34,7 +34,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Título Principal
-st.markdown('<p class="big-title">✨ Feliz Cumpleaños, Mamá ✨</p>', unsafe_allow_html=True)
+st.markdown('<p class="big-title">✨ Feliz Cumpleaños, Mami ✨</p>', unsafe_allow_html=True)
 st.markdown('<p class="subtitle">Un detalle con todo mi amor para la reina de la casa</p>', unsafe_allow_html=True)
 
 # 1. CONTADOR REGRESIVO PARA EL 1 DE ENERO
@@ -71,7 +71,7 @@ if password == "01011960":
     
     st.markdown("""
     <div class="card-mama">
-        <h3 style="color: #D4AF37;">💝 ¡TE AMO, MAMÁ CARMEN! 💝</h3>
+        <h3 style="color: #D4AF37;">💝 ¡TE AMO, MAMI! 💝</h3>
         <p style="font-size: 18px; color: #4E342E; line-height: 1.6;">
             <b>Mamita linda</b>, hoy que comienza un nuevo año y que celebras una vuelta más al sol, 
             quiero darte las gracias por ser mi guía, mi apoyo incondicional y el pilar de mi vida.<br><br>
@@ -79,7 +79,7 @@ if password == "01011960":
             testimonio de lo mucho que te admiro y te amo. Te mereces toda la felicidad del mundo, 
             hoy y cada día de este año que comienza.<br><br>
             ¡Que Dios te llene de salud, bendiciones y muchas alegrías!<br><br>
-            <b>¡Feliz Cumpleaños, Mamá! 🥂🎂</b>
+            <b>¡Feliz Cumpleaños, Mami! 🥂🎂</b>
         </p>
     </div>
     """, unsafe_allow_html=True)
