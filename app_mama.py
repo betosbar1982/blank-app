@@ -66,25 +66,7 @@ st.write("Introduce tu clave secreta (Tu fecha de cumpleaños en formato DDMMAAA
 password = st.text_input("Introduce el código secreto:", type="password")
 
 if password == "01011960": # Recuerda cambiar 1960 por el año real de tu mamá
-    # Efecto espectacular de Lluvia de Confeti Profesional (Enlace Corregido) 🎉
-    st.markdown("""
-        <script src="https://jsdelivr.net"></script>
-        <script>
-            confetti({
-                particleCount: 150,
-                spread: 80,
-                origin: { y: 0.6 }
-            });
-            var duration = 3 * 1000;
-            var end = Date.now() + duration;
-            (function frame() {
-                confetti({ particleCount: 5, angle: 60, spread: 55, origin: { x: 0 } });
-                confetti({ particleCount: 5, angle: 120, spread: 55, origin: { x: 1 } });
-                if (Date.now() < end) { requestAnimationFrame(frame); }
-            }());
-        </script>
-    """, unsafe_allow_html=True)
-    
+     
     # También dejamos los globos y la nieve nativos para máxima fiesta de Año Nuevo
     st.balloons()
     st.snow()
