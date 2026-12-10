@@ -3,7 +3,7 @@ import datetime
 import time
 
 # Configuración de la página con estilo elegante para mamá
-st.set_page_config(page_title="¡Feliz Cumpleaños Mamá!", page_icon="💝", layout="centered")
+st.set_page_config(page_title="¡Feliz Cumpleaños Mami!", page_icon="💝", layout="centered")
 
 # Estilos CSS personalizados (Oro, elegancia y calidez)
 st.markdown("""
@@ -54,7 +54,7 @@ if ahora < fecha_cumple:
     with col3:
         st.metric(label="Minutos", value=f"{int((diferencia.seconds % 3600) // 60)}")
 else:
-    st.subheader("🎉 ¡FELIZ CUMPLE Y FELIZ AÑO NUEVO, MAMÁ! 🎉")
+    st.subheader("🎉 ¡FELIZ CUMPLE Y FELIZ AÑO NUEVO, MAMI! 🎉")
 
 st.write("---")
 
@@ -66,14 +66,14 @@ st.write("Introduce tu clave secreta (Tu fecha de cumpleaños en formato DDMMAAA
 password = st.text_input("Introduce el código secreto:", type="password")
 
 if password == "01011960": # Recuerda cambiar 1960 por el año real de tu mamá
-     
+      
     # También dejamos los globos y la nieve nativos para máxima fiesta de Año Nuevo
     st.balloons()
     st.snow()
     
     st.markdown("""
     <div class="card-mama">
-        <h3 style="color: #D4AF37;">💝 ¡TE AMO, MAMÁ CARMEN! 💝</h3>
+        <h3 style="color: #D4AF37;">💝 ¡TE AMO, MAMI! 💝</h3>
         <p style="font-size: 18px; color: #4E342E; line-height: 1.6;">
             <b>Mamita linda</b>, hoy que comienza un nuevo año y que celebras una vuelta más al sol, 
             quiero darte las gracias por ser mi guía, mi apoyo incondicional y el pilar de mi vida.<br><br>
@@ -81,7 +81,7 @@ if password == "01011960": # Recuerda cambiar 1960 por el año real de tu mamá
             testimonio de lo mucho que te admiro y te amo. Te mereces toda la felicidad del mundo, 
             hoy y cada día de este año que comienza.<br><br>
             ¡Que Dios te llene de salud, bendiciones y muchas alegrías!<br><br>
-            <b>¡Feliz Cumpleaños, Mamá! 🥂🎂</b>
+            <b>¡Feliz Cumpleaños, Mami! 🥂🎂</b>
         </p>
     </div>
     """, unsafe_allow_html=True)
