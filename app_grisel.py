@@ -73,17 +73,18 @@ if password == "20011985":
     
     st.markdown("""
     <div class="card-love">
-        <h3 style="color: #C2185B;">❤️ ¡TE ADORO, GRISEL! ❤️</h3>
+        <h3 style="color: #C2185B;">❤️ ¡TE ADORO INMENSAMENTE MI AMOR! ❤️</h3>
         <p style="font-size: 18px; color: #424242; line-height: 1.6;">
             <b>Mi Grisel hermosa</b>, A veces es difícil poner en palabras todo lo que provocas en mí, 
             pero quería intentar decirte lo mucho que significas. Me encantas muchísimo,
             Grisel. No es solo lo linda que eres por fuera, sino la forma en que iluminas todo
             a tu alrededor cuando sonríes o cuando hablas de las cosas que te gustan.<br><br>
             Este espacio lo programé pensando en ti, cuidando cada detalle, porque te mereces un mundo 
-            lleno de magia, sorpresas y un amor infinito. Gracias por haber llegado a mi vida, eres lo mejor
+            lleno de magia, sorpresas y un amor infinito. Gracias por haber llegado a mi vida 
+            y hacerme la persona mas feliz del mundo, eres lo mejor
             que me ha pasado.<br><br>
             ¡Que este nuevo año de vida te traiga puras bendiciones y sonrisas!.<br><br>
-            <b>Feliz Cumpleaños, mi vida. 👑🌹</b>
+            <b>Feliz Cumpleaños, mi vida hermosa. 👑🌹</b>
         </p>
     </div>
     """, unsafe_allow_html=True)
