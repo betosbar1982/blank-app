@@ -36,7 +36,7 @@ st.markdown("""
 
 # Título Principal
 st.markdown('<p class="big-title">🌹 Para la mujer mas linda 🌹</p>', unsafe_allow_html=True)
-st.markdown('<p class="subtitle">Un detalle único para una mujer extraordinaria</p>', unsafe_allow_html=True)
+st.markdown('<p class="subtitle">Un detalle único para una mujer increiblemente extraordinaria</p>', unsafe_allow_html=True)
 
 # 1. CONTADOR REGRESIVO EMOCIONANTE
 # Fecha del cumpleaños de Grisel: 20 de Enero de 2027
