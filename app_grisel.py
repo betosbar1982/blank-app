@@ -9,7 +9,7 @@ st.set_page_config(page_title="Feliz Cumpleaños mi Amor!", page_icon="🌹", la
 st.markdown("""
     <style>
     .big-title {
-        font-size:42px !important;
+        font-size:34px !important;
         font-weight: bold;
         color: #D32F2F; /* Rojo Pasión */
         text-align: center;
