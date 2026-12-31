@@ -39,7 +39,7 @@ st.markdown('<p class="subtitle">Un detalle con todo mi amor para la reina de la
 
 # 1. CONTADOR REGRESIVO PARA EL 1 DE ENERO
 # Cambia el año a 2027 ya que hoy es diciembre de 2026
-fecha_cumple = datetime.datetime(2027, 1, 1, 0, 0)
+fecha_cumple = datetime.datetime(2028, 1, 1, 0, 0)
 ahora = datetime.datetime.now()
 
 if ahora < fecha_cumple:
